@@ -2107,14 +2107,16 @@
          "image": "https://static.eldiario.es/clip/1dbb25ae-50eb-4b12-8e8c-b87f5b91330f_16-9-discover-aspect-ratio_default_0.jpg",
         "url": "https://deportesx.live/match/latin-2733"
                                    },{
-          "name": "prueba 2+",
+          "name": "prueba 2",
           "image": "https://static.eldiario.es/clip/1dbb25ae-50eb-4b12-8e8c-b87f5b91330f_16-9-discover-aspect-ratio_default_0.jpg",     
-           "url" : "https://envivo.evaulthub.com/events/8629227367",
-              "isHost" : "true"
+         "url":"https://www.freeshot.live/live-tv/movistar-liga-de-campeones/92",
+            "referer" : "https://freeshot.live/",
+      "isHost": "true"
                                       },{
           "name": "prueba 3",
           "image": "https://static.eldiario.es/clip/1dbb25ae-50eb-4b12-8e8c-b87f5b91330f_16-9-discover-aspect-ratio_default_0.jpg",       
-"source":"https://kpores.ru/play/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwidHlwIjoiSldUIn0..wpSZycfmMevBcNm_.ZHxExrSVkoZPohlRiO9rOETIiFcL6LLI16CHKMP0eXMACln4F-JZOWDpQXxeoJqAQ22c3CvSmsbZbjUSLSpNiJ57jCbOw2G9QAb4H2UsuFEC6gXWS4zITqKz2hzR11Vl31B1j41MzmEa-iD73XcKsg.rog99uFEYobZC5yWs8XaOw",
+"url":"https://wideiptv.top/player/MLIGADECAMPEONES",
+            "referer" : "https://freeshot.live/",
       "isHost": "true"
                                                        
                                      }, {
