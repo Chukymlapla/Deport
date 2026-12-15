@@ -1,6 +1,6 @@
 {
 	"name": "ChukyHood",
-    "author": "chuky (Actualizada al  12-12-2026)",
+    "author": "chuky (Actualizada al  15-12-2026)",
     "image": "https://i.ibb.co/RbqRNzW/Chuky-Hood.jpg",
     "telegram": "+rvlnLxcvsGY1NmZk",
     "url": "https://raw.githubusercontent.com/Chukymlapla/Deport/refs/heads/main/Deport", 
@@ -735,12 +735,14 @@
 			"isHost" : "true"
                        }, {
 			"name": "Op 1",
+                                                       "name": "L1", 
 			"image": "https://i.ibb.co/7KyszFh/copa-del-rey.jpg",
                                                        "info" : " 𝓑𝓎 😈🅲🅷🆄🅺🆈​​​​​© ",
 		      	  "url": "https://embedme.click/player/3/49",
                           "isHost": "true"  
                                            }, { 
                                                       "name": "Op 2",
+                                                        "name": "Op L2",
 			"image": "https://i.ibb.co/7KyszFh/copa-del-rey.jpg",
                                                        "info" : " 𝓑𝓎 😈🅲🅷🆄🅺🆈​​​​​© ",
            	                                          "url" : "https://embedme.click/player/3/50",
@@ -775,12 +777,30 @@
                                                        "info" : " 𝓑𝓎 😈🅲🅷🆄🅺🆈​​​​​© ",
 		      	   "url" :  "https://tflix.pw/channel/m-laliga-4-b936bbf1",
 			 "isHost":"true"
+                         }, {           
+			"name": "Op 5",
+			"image": "https://i.ibb.co/7KyszFh/copa-del-rey.jpg",
+                                                        "info" : " 𝓑𝓎 😈🅲🅷🆄🅺🆈​​​​​© ",
+	                                    "url" : "https://sporrtsonline.top/channels/hd/hd9.php",
+			 "isHost":"true"  
+                       }, {
+			"name": "Op 5",
+			"image": "https://i.ibb.co/7KyszFh/copa-del-rey.jpg",
+                                                       "info" : " 𝓑𝓎 😈🅲🅷🆄🅺🆈​​​​​© ",
+		      	   "url" :  "https://tflix.su/channel/m-liga-de-campeones-29be870d",
+			 "isHost":"true"
                                                           }, {
 			"name": "TVE",
 			"image": "https://i.ibb.co/7KyszFh/copa-del-rey.jpg",
                                                        "info" : " 𝓑𝓎 😈🅲🅷🆄🅺🆈​​​​​© ",
 		      	   "url" :  "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8",
 			 "userAgent":""
+                                                             }, {
+			"name": "TVE",
+			"image": "https://i.ibb.co/7KyszFh/copa-del-rey.jpg",
+                                                       "info" : " 𝓑𝓎 😈🅲🅷🆄🅺🆈​​​​​© ", 
+                                                          "url" : "https://sporrtsonline.top/channels/hd/hd6.php",
+			 "isHost":"true"  
                      }]  
                           }, {
 		"name": "Champion League  𝓑𝓎 😈 🅲🅷🆄🅺🆈​​​​​©",
