@@ -1264,7 +1264,7 @@
                           "name": "DAZN Liga (Opción 8) ",
                     "image": "https://i.ibb.co/7KTBbcw/1-0-1-76-C9-40-E-1-C00000-0-0-0.png",
                                                       "info" : " 𝓑𝓎 😈🅲🅷🆄🅺🆈​​​​​© ",
-	                "url" : "https://emb.apl443.me/player/live.php?id=248022&w=700&h=480",
+	                "url" : "https://emb.apl77.xyz/player/live.php?id=248022&w=700&h=480",
 			"isHost": "true"
                         }, {
                       "name" : "29",
@@ -1307,17 +1307,8 @@
                  "name": "(DAZN 2)",
 			"image": "https://i.ibb.co/C7RpvcF/1-0-1-772-A-416-1-C00000-0-0-0.png",
                                                       "info" : " 𝓑𝓎 😈🅲🅷🆄🅺🆈​​​​​© ",
-           		 "source": "own",
-          "channel_id": "3",
-          "name": "DAZN 2",
-          "type": "iframe",
-          "url": "https://bp.zicotv.cc/api/player/3",
-          "player_url": "https://bp.zicotv.cc/api/player/3",
-          "hd": "true",
-          "language": "es",
-          "is_streaming": "true",
-          "viewers": 124,
-          "referrer_policy": "no-referrer"    
+          "url": "https://emb.apl77.xyz/player/live.php?id=250229&w=512&h=288,
+           "isHost": "true" 
 	           },{ 
                  "name": "29",
                 "name": "(DAZN 2)",
@@ -1336,7 +1327,7 @@
                "name": "(DAZN 3)",
                     "image": "https://i.ibb.co/3NQ78Sx/1-0-1-77-BE-40-A-1-C00000-0-0-0.png",
                                                       "info" : " 𝓑𝓎 😈🅲🅷🆄🅺🆈​​​​​© ",
-                                                             "url" : "https://embedme.click/player/3/58",
+                                                             "url" : "https://emb.apl77.xyz/player/live.php?id=250229&w=728&h=480",
                           "isHost": "true"    
 	          },{ 
                  "name": "(DAZN 4)",
