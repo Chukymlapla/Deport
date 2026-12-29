@@ -2274,7 +2274,41 @@
                                                       "info" : " 𝓑𝓎 😈🅲🅷🆄🅺🆈​​​​​© ",
 			                  "url" : "https://tiroalpalooffi.net/",
                                                                        "embed" : "true"
-                                                                      
+                                  }]
+                          }, {
+		"name": "italia",
+		"image": "https://img.magnific.com/fotos-premium/bandera-italiana-seda-brillante-ondeando-aislada_1186681-540.jpg?semt=ais_hybrid&w=740&q=80",
+		"info": "",
+		"stations": [{
+                                   "name": "rai 1",
+			"image": "https://img.magnific.com/fotos-premium/bandera-italiana-seda-brillante-ondeando-aislada_1186681-540.jpg",
+                                                      "info" : " 𝓑𝓎 😈🅲🅷🆄🅺🆈​​​​​© ",
+			                  "url" : "https://d3k8wzt41aflvx.cloudfront.net/RAI1/Live.m3u8",
+                                                                       "userAgent" : ""
+                                                                      },{
+                     "name": "rai 2",
+			"image": "https://img.magnific.com/fotos-premium/bandera-italiana-seda-brillante-ondeando-aislada_1186681-540.jpg",
+                                                      "info" : " 𝓑𝓎 😈🅲🅷🆄🅺🆈​​​​​© ",
+			                  "url" : "https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8",
+                                                                       "userAgent" : ""
+                                                                    },{
+                     "name": "rai 3",
+			"image": "https://img.magnific.com/fotos-premium/bandera-italiana-seda-brillante-ondeando-aislada_1186681-540.jpg",
+                                                      "info" : " 𝓑𝓎 😈🅲🅷🆄🅺🆈​​​​​© ",
+			                  "url" : "https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8",
+                                                                       "userAgent" : "" 
+                                                               },{
+                     "name": "rai-italia-europa-e-africa",
+			"image": "https://img.magnific.com/fotos-premium/bandera-italiana-seda-brillante-ondeando-aislada_1186681-540.jpg",
+                                                      "info" : " 𝓑𝓎 😈🅲🅷🆄🅺🆈​​​​​© ",
+			                  "url" : "https://5db313b643fd8.streamlock.net/rete/rete/playlist.m3u8",
+                                                                       "userAgent" : "" 
+                                                                },{
+                     "name": "rai scuola",
+			"image": "https://img.magnific.com/fotos-premium/bandera-italiana-seda-brillante-ondeando-aislada_1186681-540.jpg",
+                                                      "info" : " 𝓑𝓎 😈🅲🅷🆄🅺🆈​​​​​© ",
+			                  "url" : "https://5db313b643fd8.streamlock.net/rete/rete/playlist.m3u8",
+                                                                       "userAgent" : "" 
 			}]
              }] 
 }
